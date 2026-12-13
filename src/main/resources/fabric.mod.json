@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "customcolors",
+  "version": "1.0.1+26.3",
+  "name": "Custom Colors",
+  "description": "Allows players to set custom colors via teams! Compatible with permissions api.",
+  "authors": [
+    "Arco23"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/modid/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.customcolors.CustomColors"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.166.2"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
